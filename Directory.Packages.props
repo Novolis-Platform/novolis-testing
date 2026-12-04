@@ -21,12 +21,6 @@
     <PackageVersion Include="VarDump" Version="2.0.9" />
     <PackageVersion Include="Novolis.CodeGen.Reflection.Dump" Version="2027.0.*" />
     <PackageVersion Include="Appium.WebDriver" Version="9.0.0" />
-    <PackageVersion Include="AlmostServiceBus.TestHost" Version="0.7.2" />
-    <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
-    <PackageVersion Include="Novolis.Messaging.ServiceBus.Abstractions" Version="2027.0.*" />
-    <PackageVersion Include="Novolis.Messaging.ServiceBus.Broker.Almost" Version="2027.0.*" />
-    <PackageVersion Include="Novolis.Messaging.ServiceBus.Client" Version="2027.0.*" />
-    <PackageVersion Include="Novolis.Messaging.ServiceBus.Primitives" Version="2027.0.*" />
     <PackageVersion Include="SSH.NET" Version="2026.0.0" />
   </ItemGroup>
 </Project>

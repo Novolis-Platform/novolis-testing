@@ -26,7 +26,6 @@ Follow [library-boundaries](https://github.com/Novolis-Platform/novolis-governan
 - `Novolis.Testing.Playwright`
 - `Novolis.Testing.Coverage`
 - `Novolis.Testing.Logging`
-- `Novolis.Testing.ServiceBus`
 - `Novolis.Testing.TestBases`
 - `Novolis.Testing.Testcontainers`
 - `Novolis.Testing.TestServer`

@@ -6,7 +6,6 @@
     <Project Path="src/Novolis.Testing.Budgets/Novolis.Testing.Budgets.csproj" />
     <Project Path="src/Novolis.Testing.Testcontainers/Novolis.Testing.Testcontainers.csproj" />
     <Project Path="src/Novolis.Testing.TestServer/Novolis.Testing.TestServer.csproj" />
-    <Project Path="src/Novolis.Testing.ServiceBus/Novolis.Testing.ServiceBus.csproj" />
     <Project Path="src/Novolis.Testing.Coverage/Novolis.Testing.Coverage.csproj" />
     <Project Path="src/Novolis.Testing.Appium/Novolis.Testing.Appium.csproj" />
     <Project Path="src/Novolis.Testing.Playwright/Novolis.Testing.Playwright.csproj" />

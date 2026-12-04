@@ -19,7 +19,6 @@ Published docs: [https://novolis-platform.github.io/.github/novolis-testing/](ht
 | `Novolis.Testing.Appium` |
 | `Novolis.Testing.Coverage` |
 | `Novolis.Testing.Logging` |
-| `Novolis.Testing.ServiceBus` |
 | `Novolis.Testing.TestBases` |
 | `Novolis.Testing.Testcontainers` |
 | `Novolis.Testing.TestServer` |
