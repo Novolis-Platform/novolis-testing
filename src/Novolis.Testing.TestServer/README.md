@@ -51,5 +51,5 @@ Use when you need a minimal API surface without a full `WebApplication` project.
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages).
+Pre-release (`2027.0.*` on GitHub Packages).
 

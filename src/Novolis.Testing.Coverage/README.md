@@ -9,7 +9,7 @@ CLIs (`novolis-coverage`) are thin orchestrators of that library.
 ## Install
 
 ```powershell
-dotnet add package Novolis.Testing.Coverage --version 2026.1.*
+dotnet add package Novolis.Testing.Coverage --version 2027.0.*
 ```
 
 ## Quick start

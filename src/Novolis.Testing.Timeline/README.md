@@ -20,7 +20,7 @@ drivers, or deterministic fixtures. It writes:
 ## Install
 
 ```xml
-<PackageReference Include="Novolis.Testing.Timeline" Version="2026.1.*" />
+<PackageReference Include="Novolis.Testing.Timeline" Version="2027.0.*" />
 ```
 
 ## Quick start
