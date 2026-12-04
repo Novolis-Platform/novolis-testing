@@ -14,7 +14,7 @@ Fluent Kestrel test host builder for in-process HTTP integration tests.
 dotnet add package Novolis.Testing.TestServer
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

@@ -14,7 +14,7 @@ Reusable TUnit bases for `WebApplication` and generic `IHost` integration tests.
 dotnet add package Novolis.Testing.TestBases
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

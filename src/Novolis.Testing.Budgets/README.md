@@ -14,7 +14,7 @@ TUnit ceilings for elapsed time, allocated bytes, and throughput. A separate rea
 dotnet add package Novolis.Testing.Budgets
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), [TUnit](https://www.nuget.org/packages/TUnit).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), [TUnit](https://www.nuget.org/packages/TUnit).
 
 ## Quick start
 

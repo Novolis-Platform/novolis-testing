@@ -14,7 +14,7 @@ TUnit fixture for [AlmostServiceBus](https://github.com/gkinsman/AlmostServiceBu
 dotnet add package Novolis.Testing.ServiceBus
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`). Local multi-repo builds: open `d:\novolis\Novolis.Platform.slnx` (ProjectReference mode) until Service Bus packages are on GitHub Packages.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`). Local multi-repo builds: open `d:\novolis\Novolis.Platform.slnx` (ProjectReference mode) until Service Bus packages are on GitHub Packages.
 
 ## Quick start
 

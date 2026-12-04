@@ -14,7 +14,7 @@ TUnit helpers that open Android and Windows Appium sessions for MAUI hosts and w
 dotnet add package Novolis.Testing.Appium
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), [TUnit](https://www.nuget.org/packages/TUnit), [Appium server](https://appium.io/docs/en/latest/quickstart/test-dotnet/) already listening (default `http://127.0.0.1:4723/`). Install UiAutomator2 and/or the Windows driver on that server outside this repo. Override the URI with `APPIUM_HOST`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), [TUnit](https://www.nuget.org/packages/TUnit), [Appium server](https://appium.io/docs/en/latest/quickstart/test-dotnet/) already listening (default `http://127.0.0.1:4723/`). Install UiAutomator2 and/or the Windows driver on that server outside this repo. Override the URI with `APPIUM_HOST`.
 
 ## Quick start (Android)
 

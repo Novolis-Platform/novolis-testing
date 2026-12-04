@@ -14,7 +14,7 @@ TUnit test output helpers: JSON dumps, tables, and C# literal formatting.
 dotnet add package Novolis.Testing.TUnit
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), [TUnit](https://www.nuget.org/packages/TUnit).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), [TUnit](https://www.nuget.org/packages/TUnit).
 
 ## Quick start
 

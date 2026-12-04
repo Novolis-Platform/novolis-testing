@@ -14,7 +14,7 @@ Opinionated Testcontainers runner with lifetime limits for integration tests.
 dotnet add package Novolis.Testing.Testcontainers
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), Docker.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), Docker.
 
 ## Quick start
 

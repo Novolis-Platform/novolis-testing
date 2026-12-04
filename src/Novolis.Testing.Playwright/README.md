@@ -25,7 +25,7 @@ This package does not start the application under test. Hours (and other hosts) 
 dotnet add package Novolis.Testing.Playwright
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), [TUnit.Playwright](https://www.nuget.org/packages/TUnit.Playwright). Chromium is installed through `Microsoft.Playwright.Program.Main(["install", "chromium"])` — C#, not Node. Override the artifact root with `NOVOLIS_PLAYWRIGHT_ARTIFACTS`. Set `NOVOLIS_PLAYWRIGHT_HEADED=1` to show the browser.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), [TUnit.Playwright](https://www.nuget.org/packages/TUnit.Playwright). Chromium is installed through `Microsoft.Playwright.Program.Main(["install", "chromium"])` — C#, not Node. Override the artifact root with `NOVOLIS_PLAYWRIGHT_ARTIFACTS`. Set `NOVOLIS_PLAYWRIGHT_HEADED=1` to show the browser.
 
 ## Quick start
 
