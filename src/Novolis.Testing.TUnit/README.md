@@ -29,7 +29,7 @@ output.WriteJson(new { Id = 1, Name = "alpha" });
 var opts = output.GetDefaultJsonSerializerOptions();
 ```
 
-Depends on `Novolis.CodeGen.Reflection.Dump` for rich object formatting.
+C# object formatting uses VarDump directly.
 
 ## Related packages
 

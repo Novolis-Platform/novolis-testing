@@ -1,7 +1,6 @@
-using TUnit.Core;
 using System.ComponentModel;
-
-using Novolis.CodeGen.Reflection.Dump;
+using TUnit.Core;
+using VarDump;
 using VarDump.Visitor;
 
 namespace Novolis.Testing.TUnit;
@@ -13,7 +12,7 @@ public static class TestOutputCSharpExtensions
     /// Writes the provided source object as C# code to the test output.
     /// </summary>
     /// <remarks>
-    /// The C# code is written using <see cref="DumpExtensions.DumpClass"/>
+    /// The C# code is written with <see cref="CSharpDumper"/>.
     /// </remarks>
     /// <example>
     /// <code>
@@ -36,7 +35,7 @@ public static class TestOutputCSharpExtensions
     public static void WriteCSharp<T>(this TestContext? outputHelper, T source, DumpOptions? dumpOptions = null)
     {
         var options = dumpOptions ?? DumpOptions;
-        outputHelper?.WriteLine(source.DumpClass(options));
+        outputHelper?.WriteLine(new CSharpDumper(options).Dump(source));
     }
 
     /// <summary>
@@ -49,8 +48,9 @@ public static class TestOutputCSharpExtensions
     /// <param name="dumpOptions">The options for dumping the elements. Null to use the default options.</param>
     public static void WriteCSharp<T>(this TestContext? outputHelper, IEnumerable<T> source, Func<T, string> idSelector, DumpOptions? dumpOptions = null)
     {
+        ArgumentNullException.ThrowIfNull(idSelector);
         var options = dumpOptions ?? DumpOptions;
-        outputHelper?.WriteLine(source.DumpEnumerable(idSelector, options));
+        outputHelper?.WriteLine(new CSharpDumper(options).Dump(source));
     }
 
     private static DumpOptions DumpOptions => new DumpOptions()

@@ -8,7 +8,6 @@
     <IsTestingPlatformApplication>false</IsTestingPlatformApplication>
   </PropertyGroup>
   <ItemGroup>
-    <LibraryReference Include="Novolis.CodeGen.Reflection.Dump" />
     <ProjectReference Include="..\Novolis.Testing.TestBases\Novolis.Testing.TestBases.csproj" />
     
     <PackageReference Include="ConsoleTableExt" />

@@ -1,5 +1,5 @@
-using Novolis.CodeGen.Reflection.Dump;
 using Novolis.Testing.Timeline;
+using VarDump;
 
 namespace Novolis.Testing.Unit;
 
@@ -8,7 +8,7 @@ public sealed class TimelineHtmlRendererTests
     [Test]
     public async Task Dump_writes_the_door_sample_as_csharp()
     {
-        var source = TimelineDoorSample.Create().DumpVar();
+        var source = new CSharpDumper().Dump(TimelineDoorSample.Create());
         await Assert.That(source).Contains("Hours door");
         await Assert.That(source).Contains("Open door");
         await Assert.That(source).Contains("frames/01-Open_door.png");
