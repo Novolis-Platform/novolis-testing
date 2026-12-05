@@ -13,5 +13,6 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Novolis.Testing.Unit/Novolis.Testing.Unit.csproj" />
+    <Project Path="tests/Novolis.IO.Budget/Novolis.IO.Budget.csproj" />
   </Folder>
 </Solution>

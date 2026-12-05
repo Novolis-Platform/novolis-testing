@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Novolis.IO.Budget</RootNamespace>
+    <TestingPlatformCommandLineArguments>--show-stdout All --show-test-results all</TestingPlatformCommandLineArguments>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="TUnit" />
+    <ProjectReference Include="..\..\src\Novolis.Testing.Budgets\Novolis.Testing.Budgets.csproj" />
+    <LibraryReference Include="Novolis.IO.Ndjson" />
+  </ItemGroup>
+</Project>
